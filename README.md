@@ -1,2 +1,2 @@
 # Portafolio_1
-paguina web personal 
+pagina web personal 
